@@ -17,7 +17,7 @@ Merchant document request tracker built with MySQL and Power BI: upload and revi
 
    
 ## Dashboard
-![DocTrack dashboard](dashboard.png.jpeg)
+![DocTrack dashboard](dashboard_final.jpeg)
 
 ## Features
 - SQL views flag requests as Met, Submitted late, Breached, Due soon or Open
