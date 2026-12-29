@@ -24,3 +24,12 @@ Merchant document request tracker built with MySQL and Power BI: upload and revi
 - Triggers block a document due date later than the case deadline
 - Power BI dashboard for pending follow-ups and on-time rate
 - Python script exports follow-ups with reminder messages to Excel
+
+## Power BI file
+
+`DocTrack.pbix` is the dashboard for this project. It shows total requests,
+pending follow-ups, case TAT breaches, merchant on-time rate and average
+review and response times, using made-up data.
+
+Download it and open it in Power BI Desktop. Refreshing the data needs
+your own local `doctrack_db` MySQL database.
