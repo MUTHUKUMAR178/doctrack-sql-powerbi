@@ -1,3 +1,18 @@
 # doctrack-sql-powerbi
 Merchant document request tracker built with MySQL and Power BI: upload and review tracking, pending follow-ups and TAT breaches (prototype on dummy data).
 [Dashboard](dashboard.png)
+
+## How to run
+
+1. Run the original setup SQL files in MySQL.
+2. Run `01_sla_views.sql`, `02_seed_data_part1.sql`,
+   `03_seed_data_part2.sql` and `04_deadline_check.sql` in order.
+3. Set a password for the report user (run as root):
+
+   ```sql
+   ALTER USER 'analyst_user'@'localhost' IDENTIFIED BY 'choose_your_password';
+   GRANT SELECT ON doctrack_db.v_pending_followups TO 'analyst_user'@'localhost';
+   ```
+
+4. `pip install mysql-connector-python openpyxl`
+5. `python my_report.py` and enter the password you chose.
